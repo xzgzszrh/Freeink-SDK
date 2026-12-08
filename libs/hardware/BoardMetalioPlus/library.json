@@ -1,0 +1,12 @@
+{
+  "name": "BoardMetalioPlus",
+  "version": "0.1.0",
+  "description": "Metalio E-Ink 4 Plus (ESP32-S31) board support: shared I2C bus, TCA9555, TPS65185 access, keys, rails, power-off",
+  "license": "MIT",
+  "frameworks": ["arduino", "espidf"],
+  "platforms": ["espressif32"],
+  "build": {
+    "includeDir": "include",
+    "srcDir": "src"
+  }
+}

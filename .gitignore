@@ -1,0 +1,10 @@
+.pio/
+.vscode/
+.cache/
+*.o
+*.a
+.DS_Store
+__pycache__/
+*.py[cod]
+tools/firmware/DisplayAudit.java
+docs/xteink-x4pro-licorice-analysis.md
