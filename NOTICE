@@ -1,7 +1,7 @@
 FreeInk SDK
 Copyright (c) 2026 FreeInk
 
-FreeInk's own code is licensed under the MIT License (see LICENSE).
+FreeInk's base code is licensed under the MIT License (see licenses/MIT-FreeInk.txt). BoBoOS contributions are licensed under the Mozilla Public License 2.0 (see LICENSE).
 Third-party code and data retain their own notices. The recorded base for
 libs/display/epdiy is Free-Ink/epdiy, branch esp32s31 at 3953768;
 libs/display/FreeInkDisplay plus libs/hardware/BoardMetalioPlus/*/MetalioPlusEpdBoard.*

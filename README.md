@@ -59,7 +59,7 @@ architecture — but the inherited waveforms are the upstream's, and the
 re-architecture itself is comparatively new code that has had less multi-person
 field testing than the upstream.
 
-> The SDK has an [MIT license](LICENSE). Bundled third-party code and data have
+> BoBoOS contributions to this repository are licensed under the [MPL 2.0](LICENSE). The FreeInk SDK base code stays under the [MIT License](licenses/MIT-FreeInk.txt). Bundled third-party code and data have
 > their own notices; see [NOTICE](NOTICE), including the Metalio Plus waveform terms.
 
 ## Architecture
@@ -897,7 +897,7 @@ an issue or email hello@freeink.org.
 
 ## License
 
-The [MIT License](LICENSE) covers FreeInk's own code. Retain the upstream
+The [MIT License](licenses/MIT-FreeInk.txt) covers FreeInk's base code, and the [MPL 2.0](LICENSE) covers BoBoOS contributions. Retain the upstream
 notices for derived code and assets; [NOTICE](NOTICE) identifies the EPDiy
 library and the separate Metalio Plus waveform evidence and open questions.
 
